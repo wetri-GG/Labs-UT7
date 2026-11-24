@@ -1,3 +1,20 @@
 <resources>
-    <string name="app_name">Labs-UT7</string>
+    <string name="app_name">Registro de Guardias</string>
+    <string name="lab1">Lab1</string>
+    <string name="lab2">Lab2</string>
+    <string name="lab3">Lab3</string>
+    <string name="msg_pendiente">Aún no configurado</string>
+    <string name="hint_soldado">Nombre del soldado</string>
+    <string name="etiqueta_rango">Rango militar</string>
+    <string name="etiqueta_estado">En guardia</string>
+    <string name="boton_guardar">Guardar</string>
+    <string name="msg_guardado">Datos guardados</string>
+    <string name="msg_nombre_vacio">El nombre no puede estar vacío</string>
+
+    <!-- El orden define el valor Int: 0 Recluta, 1 Capitán, 2 Veterano -->
+    <string-array name="rangos">
+        <item>Recluta</item>
+        <item>Capitán</item>
+        <item>Veterano</item>
+    </string-array>
 </resources>
