@@ -9,7 +9,7 @@
     <string name="etiqueta_estado">En guardia</string>
     <string name="boton_guardar">Guardar</string>
     <string name="msg_guardado">Datos guardados</string>
-    <string name="msg_nombre_vacio">El nombre no puede estar vacío</string>
+    <string name="msg_nombre_vacio">El nombre no me puede estar vacío</string>
 
     <!-- El orden define el valor Int: 0 Recluta, 1 Capitán, 2 Veterano -->
     <string-array name="rangos">

@@ -21,10 +21,12 @@ class MainActivity : AppCompatActivity() {
             startActivity(Intent(this, Lab1Activity::class.java))
         }
 
-        // Lab2 y Lab3 todavía sin configurar
+        // Lab2: Pergaminos de la cuidadela blanca
         btnLab2.setOnClickListener {
-            Toast.makeText(this, R.string.msg_pendiente, Toast.LENGTH_SHORT).show()
+            startActivity(Intent(this, Lab2Activity::class.java))
         }
+
+        // Lab3 todavía sin configurar
         btnLab3.setOnClickListener {
             Toast.makeText(this, R.string.msg_pendiente, Toast.LENGTH_SHORT).show()
         }
