@@ -28,7 +28,7 @@ class MainActivity : AppCompatActivity() {
 
         // Lab3 todavía sin configurar
         btnLab3.setOnClickListener {
-            Toast.makeText(this, R.string.msg_pendiente, Toast.LENGTH_SHORT).show()
+            startActivity(Intent(this, Lab3Activity::class.java))
         }
     }
 }
