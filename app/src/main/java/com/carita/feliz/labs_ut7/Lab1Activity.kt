@@ -12,10 +12,10 @@ import androidx.appcompat.widget.SwitchCompat
 class Lab1Activity : AppCompatActivity() {
 
     companion object {
-        // Nombre del fichero físico: se genera RegistroGuardia.xml
+        // Nombre del fichero físico: se genera Lab1_datos
         private const val FICHERO = "Lab1_datos"
 
-        // Claves obligatorias del enunciado
+        // Claves obligatorias
         private const val KEY_SOLDADO = "KEY_SOLDADO"
         private const val KEY_RANGO = "KEY_RANGO"
         private const val KEY_ESTADO = "KEY_ESTADO"
@@ -43,11 +43,11 @@ class Lab1Activity : AppCompatActivity() {
         btnGuardar.setOnClickListener { guardar() }
     }
 
-    // La carga se hace SOLO aquí, como exige el enunciado
+    // La carga se hace SOLO aquí.
     override fun onResume() {
         super.onResume()
 
-        // Valores por defecto por si aún no hay datos (primera ejecución)
+        // Valores por defecto
         val soldado = prefs.getString(KEY_SOLDADO, "") ?: ""
         var rango = prefs.getInt(KEY_RANGO, 0)
         val enGuardia = prefs.getBoolean(KEY_ESTADO, false)
